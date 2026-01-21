@@ -4,10 +4,6 @@
   "Time": "1200",
   "RespCde": "00",
   "RespMsg": "تمت معالجة الطلب بنجاح دون وجود أي أخطاء",
-  "AdminRight": "Y",
-  "APILock": "Y",
-  "PinLock": "Y",
-  "BioLock": "N",
   "OutData": [
     {
       "StatusDescription": "جميع الصلاحيات مفعّلة حسب إعدادات النظام",
